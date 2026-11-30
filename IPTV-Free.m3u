@@ -555,6 +555,85 @@ http://stream.mcquack.net/420/index.m3u8
 
 #EXTINF:-1 group-title="📽️ Кинозал", Kinojam 2
 
+
+#EXTINF:0 tvg-rec="7",CineMan
+#EXTGRP:📽️ Кинозалы 1
+https://tinyurl.com/4tfv9tup/11004/index.m3u8
+#EXTINF:0 tvg-rec="3",CineMan Premium
+#EXTGRP:📽️ Кинозалы 1
+https://tinyurl.com/4tfv9tup/20112/index.m3u8
+#EXTINF:0 tvg-rec="7",CineMan Top
+#EXTGRP:📽️ Кинозалы 1
+https://tinyurl.com/4tfv9tup/11005/index.m3u8
+#EXTINF:0 tvg-rec="7",CineMan Action
+#EXTGRP:📽️ Кинозалы 1
+https://tinyurl.com/4tfv9tup/11006/index.m3u8
+#EXTINF:0 tvg-rec="7",CineMan Thriller
+#EXTGRP:📽️ Кинозалы 1
+https://tinyurl.com/4tfv9tup/11007/index.m3u8
+#EXTINF:0 tvg-rec="7",CineMan Мелодрама
+#EXTGRP:📽️ Кинозалы 1
+https://tinyurl.com/4tfv9tup/11008/index.m3u8
+#EXTINF:0 tvg-rec="7",CineMan Marvel
+#EXTGRP:📽️ Кинозалы 1
+https://tinyurl.com/4tfv9tup/11009/index.m3u8
+#EXTINF:0 tvg-rec="7",CineMan Ужасы
+#EXTGRP:📽️ Кинозалы 1
+https://tinyurl.com/4tfv9tup/11010/index.m3u8
+#EXTINF:0 tvg-rec="7",CineMan Комедия
+#EXTGRP:📽️ Кинозалы 1
+https://tinyurl.com/4tfv9tup/11011/index.m3u8
+#EXTINF:0 tvg-rec="7",CineMan VHS
+#EXTGRP:📽️ Кинозалы 1
+https://tinyurl.com/4tfv9tup/11012/index.m3u8
+#EXTINF:0 tvg-rec="7",CineMan РуКино
+#EXTGRP:📽️ Кинозалы 1
+https://tinyurl.com/4tfv9tup/11013/index.m3u8
+#EXTINF:0 tvg-rec="0",CineMan MiniSeries
+#EXTGRP:📽️ Кинозалы 1
+https://tinyurl.com/4tfv9tup/19437/index.m3u8
+#EXTINF:0 tvg-rec="0",CineMan Криминальные Сериалы
+#EXTGRP:📽️ Кинозалы 1
+https://tinyurl.com/upwnsw7p/31626/index.m3u8
+#EXTINF:0 tvg-rec="0",CineMan Комедийные Сериалы
+#EXTGRP:📽️ Кинозалы 1
+https://tinyurl.com/upwnsw7p/31628/index.m3u8
+#EXTINF:0 tvg-rec="7",CineMan Сваты
+#EXTGRP:📽️ Кинозалы 1
+https://tinyurl.com/upwnsw7p/11014/index.m3u8
+#EXTINF:0 tvg-rec="0",CineMan Катастрофы
+#EXTGRP:📽️ Кинозалы 1
+https://tinyurl.com/upwnsw7p/15106/index.m3u8
+#EXTINF:0 tvg-rec="0",CineMan Ментовские войны
+#EXTGRP:📽️ Кинозалы 1
+https://tinyurl.com/upwnsw7p/16063/index.m3u8
+#EXTINF:0 tvg-rec="0",CineMan ПёС + Лихач
+#EXTGRP:📽️ Кинозалы 1
+https://tinyurl.com/upwnsw7p/16064/index.m3u8
+#EXTINF:0 tvg-rec="0",CineMan Лесник
+#EXTGRP:📽️ Кинозалы 1
+https://tinyurl.com/upwnsw7p/16065/index.m3u8
+#EXTINF:0 tvg-rec="0",CineMan Скорая Помощь
+#EXTGRP:📽️ Кинозалы 1
+https://tinyurl.com/upwnsw7p/15100/index.m3u8
+#EXTINF:0 tvg-rec="0",CineMan Фитнес
+#EXTGRP:📽️ Кинозалы 1
+https://tinyurl.com/upwnsw7p/31629/index.m3u8
+#EXTINF:0 tvg-rec="0",Cineman Relax 4K
+#EXTGRP:📽️ Кинозалы 1
+http://stream.mcquack.net/459/index.m3u8
+#EXTINF:0 tvg-rec="0",CineMan Симпсоны
+#EXTGRP:📽️ Кинозалы 1
+https://tinyurl.com/upwnsw7p/15101/index.m3u8
+#EXTINF:0 tvg-rec="7",CineMan Cartoons 90
+#EXTGRP:📽️ Кинозалы 1
+https://tinyurl.com/upwnsw7p/11001/index.m3u8
+#EXTINF:0 tvg-rec="7",CineMan Cartoons Short
+#EXTGRP:📽️ Кинозалы 1
+https://tinyurl.com/upwnsw7p/11002/index.m3u8
+#EXTINF:0 tvg-rec="7",CineMan Cartoons Big
+#EXTGRP:📽️ Кинозалы 1
+https://tinyurl.com/upwnsw7p/11003/index.m3u8
 #EXTINF:-1 tvg-logo="https://www.cityeden.info/logotv/kinoazija_logotip.png" tvg-id="cityedem-kinoazia" group-title="📽️ Кинозалы 1", Сити Эдем - КиноАзия
 https://cityeden.catcast.tv/content/34393/index.m3u8
 https://autopilot.catcast.tv/content/34393/index.m3u8?password=promolive
@@ -597,86 +676,6 @@ https://cityeden.catcast.tv/content/47519/index.m3u8
 https://autopilot.catcast.tv/content/38128/index.m3u8?password=promolive
 #EXTINF:-1 group-title="📽️ Кинозалы 1", Сити Эдем Христианский
 https://autopilot.catcast.tv/content/34246/index.m3u8?password=promolive
-
-
-#EXTINF:0 tvg-rec="7",CineMan
-#EXTGRP:CineMan
-https://tinyurl.com/4tfv9tup/11004/index.m3u8
-#EXTINF:0 tvg-rec="3",CineMan Premium
-#EXTGRP:CineMan
-https://tinyurl.com/4tfv9tup/20112/index.m3u8
-#EXTINF:0 tvg-rec="7",CineMan Top
-#EXTGRP:CineMan
-https://tinyurl.com/4tfv9tup/11005/index.m3u8
-#EXTINF:0 tvg-rec="7",CineMan Action
-#EXTGRP:CineMan
-https://tinyurl.com/4tfv9tup/11006/index.m3u8
-#EXTINF:0 tvg-rec="7",CineMan Thriller
-#EXTGRP:CineMan
-https://tinyurl.com/4tfv9tup/11007/index.m3u8
-#EXTINF:0 tvg-rec="7",CineMan Мелодрама
-#EXTGRP:CineMan
-https://tinyurl.com/4tfv9tup/11008/index.m3u8
-#EXTINF:0 tvg-rec="7",CineMan Marvel
-#EXTGRP:CineMan
-https://tinyurl.com/4tfv9tup/11009/index.m3u8
-#EXTINF:0 tvg-rec="7",CineMan Ужасы
-#EXTGRP:CineMan
-https://tinyurl.com/4tfv9tup/11010/index.m3u8
-#EXTINF:0 tvg-rec="7",CineMan Комедия
-#EXTGRP:CineMan
-https://tinyurl.com/4tfv9tup/11011/index.m3u8
-#EXTINF:0 tvg-rec="7",CineMan VHS
-#EXTGRP:CineMan
-https://tinyurl.com/4tfv9tup/11012/index.m3u8
-#EXTINF:0 tvg-rec="7",CineMan РуКино
-#EXTGRP:CineMan
-https://tinyurl.com/4tfv9tup/11013/index.m3u8
-#EXTINF:0 tvg-rec="0",CineMan MiniSeries
-#EXTGRP:CineMan
-https://tinyurl.com/4tfv9tup/19437/index.m3u8
-#EXTINF:0 tvg-rec="0",CineMan Криминальные Сериалы
-#EXTGRP:CineMan
-https://tinyurl.com/upwnsw7p/31626/index.m3u8
-#EXTINF:0 tvg-rec="0",CineMan Комедийные Сериалы
-#EXTGRP:CineMan
-https://tinyurl.com/upwnsw7p/31628/index.m3u8
-#EXTINF:0 tvg-rec="7",CineMan Сваты
-#EXTGRP:CineMan
-https://tinyurl.com/upwnsw7p/11014/index.m3u8
-#EXTINF:0 tvg-rec="0",CineMan Катастрофы
-#EXTGRP:CineMan
-https://tinyurl.com/upwnsw7p/15106/index.m3u8
-#EXTINF:0 tvg-rec="0",CineMan Ментовские войны
-#EXTGRP:CineMan
-https://tinyurl.com/upwnsw7p/16063/index.m3u8
-#EXTINF:0 tvg-rec="0",CineMan ПёС + Лихач
-#EXTGRP:CineMan
-https://tinyurl.com/upwnsw7p/16064/index.m3u8
-#EXTINF:0 tvg-rec="0",CineMan Лесник
-#EXTGRP:CineMan
-https://tinyurl.com/upwnsw7p/16065/index.m3u8
-#EXTINF:0 tvg-rec="0",CineMan Скорая Помощь
-#EXTGRP:CineMan
-https://tinyurl.com/upwnsw7p/15100/index.m3u8
-#EXTINF:0 tvg-rec="0",CineMan Фитнес
-#EXTGRP:CineMan
-https://tinyurl.com/upwnsw7p/31629/index.m3u8
-#EXTINF:0 tvg-rec="0",Cineman Relax 4K
-#EXTGRP:CineMan
-http://stream.mcquack.net/459/index.m3u8
-#EXTINF:0 tvg-rec="0",CineMan Симпсоны
-#EXTGRP:CineMan
-https://tinyurl.com/upwnsw7p/15101/index.m3u8
-#EXTINF:0 tvg-rec="7",CineMan Cartoons 90
-#EXTGRP:CineMan
-https://tinyurl.com/upwnsw7p/11001/index.m3u8
-#EXTINF:0 tvg-rec="7",CineMan Cartoons Short
-#EXTGRP:CineMan
-https://tinyurl.com/upwnsw7p/11002/index.m3u8
-#EXTINF:0 tvg-rec="7",CineMan Cartoons Big
-#EXTGRP:CineMan
-https://tinyurl.com/upwnsw7p/11003/index.m3u8
 
 
 #EXTINF:-1 catchup="append" catchup-days="7" catchup-source="&offset=${offset}" group-title="📹 Русский кинозал" ,Советское кино
