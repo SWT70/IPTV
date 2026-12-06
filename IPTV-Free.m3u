@@ -675,7 +675,7 @@ https://live.antenna-tv.com/kadr-arthaus/index.m3u8
 https://live.antenna-tv.com/kadr-kult/index.m3u8
 #EXTINF:-1 tvg-id="AntennaKadrAnime.ru" tvg-name="КАДР Аниме" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-anime/picon.png" group-title="📽️ Кинозалы",КАДР Аниме
 https://live.antenna-tv.com/kadr-anime/index.m3u8
-#EXTINF:-1 tvg-id="AntennaKadrBollivud.ru" tvg-name="КАДР Болливуд" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-bollivud/picon.png" group-title="КАДР (VPN)",КАДР Болливуд
+#EXTINF:-1 tvg-id="AntennaKadrBollivud.ru" tvg-name="КАДР Болливуд" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-bollivud/picon.png" group-title="📽️ Кинозалы",КАДР Болливуд
 https://live.antenna-tv.com/kadr-bollivud/index.m3u8
 #EXTINF:-1 tvg-id="AntennaKadrTurciya.ru" tvg-name="КАДР Турция" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-turciya/picon.png" group-title="📽️ Кинозалы",КАДР Турция
 https://live.antenna-tv.com/kadr-turciya/index.m3u8
