@@ -925,27 +925,9 @@ http://ub2vjlzp.virelloso.top/iptv/AMGSMZ4AXBSEPM/20021/index.m3u8
 #EXTINF:0 tvg-rec="0",Shot TV HD
 #EXTGRP:кино
 http://ub2vjlzp.virelloso.top/iptv/AMGSMZ4AXBSEPM/20022/index.m3u8
-#EXTINF:0 tvg-rec="0",4ever Drama HD UA
-#EXTGRP:кино
-http://ub2vjlzp.virelloso.top/iptv/AMGSMZ4AXBSEPM/17051/index.m3u8
 #EXTINF:0 tvg-rec="0",NOW Series HD
 #EXTGRP:кино
 http://ub2vjlzp.virelloso.top/iptv/AMGSMZ4AXBSEPM/15102/index.m3u8
-#EXTINF:0 tvg-rec="0",FilmZone Plus HD EE
-#EXTGRP:кино
-http://ub2vjlzp.virelloso.top/iptv/AMGSMZ4AXBSEPM/20025/index.m3u8
-#EXTINF:0 tvg-rec="0",Duo 3 HD LT
-#EXTGRP:кино
-http://ub2vjlzp.virelloso.top/iptv/AMGSMZ4AXBSEPM/20026/index.m3u8
-#EXTINF:0 tvg-rec="0",Turkish Dramas 3 HD IL
-#EXTGRP:кино
-http://ub2vjlzp.virelloso.top/iptv/AMGSMZ4AXBSEPM/14220/index.m3u8
-#EXTINF:0 tvg-rec="0",Turkish Dramas 2 HD IL
-#EXTGRP:кино
-http://ub2vjlzp.virelloso.top/iptv/AMGSMZ4AXBSEPM/14208/index.m3u8
-#EXTINF:0 tvg-rec="0",Turkish Dramas Plus HD IL
-#EXTGRP:кино
-http://ub2vjlzp.virelloso.top/iptv/AMGSMZ4AXBSEPM/14207/index.m3u8
 #EXTINF:0 tvg-rec="0",Citrus Holiday
 #EXTGRP:кино
 http://ub2vjlzp.virelloso.top/iptv/AMGSMZ4AXBSEPM/16089/index.m3u8
@@ -1009,12 +991,6 @@ http://ub2vjlzp.virelloso.top/iptv/AMGSMZ4AXBSEPM/101/index.m3u8
 #EXTINF:0 tvg-rec="0",FX HD
 #EXTGRP:кино
 http://ub2vjlzp.virelloso.top/iptv/AMGSMZ4AXBSEPM/19216/index.m3u8
-#EXTINF:0 tvg-rec="3",FX Comedy HD PL
-#EXTGRP:кино
-http://ub2vjlzp.virelloso.top/iptv/AMGSMZ4AXBSEPM/6107/index.m3u8
-#EXTINF:0 tvg-rec="3",Cinemax Hits HD US
-#EXTGRP:кино
-http://ub2vjlzp.virelloso.top/iptv/AMGSMZ4AXBSEPM/6152/index.m3u8
 #EXTINF:0 tvg-rec="7",Ностальгия
 #EXTGRP:кино
 http://ub2vjlzp.virelloso.top/iptv/AMGSMZ4AXBSEPM/102/index.m3u8
@@ -1222,12 +1198,6 @@ http://ub2vjlzp.virelloso.top/iptv/AMGSMZ4AXBSEPM/7067/index.m3u8
 #EXTINF:0 tvg-rec="0",Премиальное HD
 #EXTGRP:кино
 http://ub2vjlzp.virelloso.top/iptv/AMGSMZ4AXBSEPM/7222/index.m3u8
-#EXTINF:0 tvg-rec="0",RTL Passion HD DE
-#EXTGRP:кино
-http://ub2vjlzp.virelloso.top/iptv/AMGSMZ4AXBSEPM/7230/index.m3u8
-#EXTINF:0 tvg-rec="0",Romance TV DE
-#EXTGRP:кино
-http://ub2vjlzp.virelloso.top/iptv/AMGSMZ4AXBSEPM/7231/index.m3u8
 #EXTINF:0 tvg-rec="0",Киносемья HD
 #EXTGRP:кино
 http://ub2vjlzp.virelloso.top/iptv/AMGSMZ4AXBSEPM/7244/index.m3u8
@@ -1252,9 +1222,6 @@ http://ub2vjlzp.virelloso.top/iptv/AMGSMZ4AXBSEPM/7260/index.m3u8
 #EXTINF:0 tvg-rec="0",KinoJam 2 HD
 #EXTGRP:кино
 http://ub2vjlzp.virelloso.top/iptv/AMGSMZ4AXBSEPM/7261/index.m3u8
-#EXTINF:0 tvg-rec="0",TVP Seriale HD PL
-#EXTGRP:кино
-http://ub2vjlzp.virelloso.top/iptv/AMGSMZ4AXBSEPM/7281/index.m3u8
 #EXTINF:0 tvg-rec="0",Мосфильм. Золотая коллекция HD
 #EXTGRP:кино
 http://ub2vjlzp.virelloso.top/iptv/AMGSMZ4AXBSEPM/7347/index.m3u8
@@ -1900,18 +1867,6 @@ http://ub2vjlzp.virelloso.top/iptv/AMGSMZ4AXBSEPM/16054/index.m3u8
 #EXTINF:0 tvg-rec="0",Liberty Сериалы FHD
 #EXTGRP:кино
 http://ub2vjlzp.virelloso.top/iptv/AMGSMZ4AXBSEPM/16055/index.m3u8
-#EXTINF:0 tvg-rec="0",Liberty Кино ENG 4K
-#EXTGRP:кино
-http://ub2vjlzp.virelloso.top/iptv/AMGSMZ4AXBSEPM/17060/index.m3u8
-#EXTINF:0 tvg-rec="0",Liberty Мульт ENG 4K
-#EXTGRP:кино
-http://ub2vjlzp.virelloso.top/iptv/AMGSMZ4AXBSEPM/17061/index.m3u8
-#EXTINF:0 tvg-rec="0",Liberty Мульт UKR 4K
-#EXTGRP:кино
-http://ub2vjlzp.virelloso.top/iptv/AMGSMZ4AXBSEPM/18044/index.m3u8
-#EXTINF:0 tvg-rec="0",Liberty Кино UKR 4K
-#EXTGRP:кино
-http://ub2vjlzp.virelloso.top/iptv/AMGSMZ4AXBSEPM/18045/index.m3u8
 #EXTINF:0 tvg-rec="0",Liberty РусФильм 4K
 #EXTGRP:кино
 http://ub2vjlzp.virelloso.top/iptv/AMGSMZ4AXBSEPM/18046/index.m3u8
@@ -2002,9 +1957,6 @@ http://ub2vjlzp.virelloso.top/iptv/AMGSMZ4AXBSEPM/19300/index.m3u8
 #EXTINF:0 tvg-rec="0",Fresh Soviet
 #EXTGRP:кино
 http://ub2vjlzp.virelloso.top/iptv/AMGSMZ4AXBSEPM/19301/index.m3u8
-#EXTINF:0 tvg-rec="0",Cine+ Classic HD FR
-#EXTGRP:кино
-http://ub2vjlzp.virelloso.top/iptv/AMGSMZ4AXBSEPM/17039/index.m3u8
 #EXTINF:0 tvg-rec="0",Eye Media HD
 #EXTGRP:кино
 http://ub2vjlzp.virelloso.top/iptv/AMGSMZ4AXBSEPM/17064/index.m3u8
@@ -2275,45 +2227,9 @@ http://ub2vjlzp.virelloso.top/iptv/AMGSMZ4AXBSEPM/31720/index.m3u8
 #EXTINF:0 tvg-rec="0",StrahTV Фантастика 2.0 HD
 #EXTGRP:кино
 http://ub2vjlzp.virelloso.top/iptv/AMGSMZ4AXBSEPM/31722/index.m3u8
-#EXTINF:0 tvg-rec="0",Calle 13 HD ES
-#EXTGRP:кино
-http://ub2vjlzp.virelloso.top/iptv/AMGSMZ4AXBSEPM/31836/index.m3u8
-#EXTINF:0 tvg-rec="0",M+ Drama HD ES
-#EXTGRP:кино
-http://ub2vjlzp.virelloso.top/iptv/AMGSMZ4AXBSEPM/31866/index.m3u8
-#EXTINF:0 tvg-rec="0",M+ Acción HD ES
-#EXTGRP:кино
-http://ub2vjlzp.virelloso.top/iptv/AMGSMZ4AXBSEPM/31868/index.m3u8
-#EXTINF:0 tvg-rec="0",M+ Comedia HD ES
-#EXTGRP:кино
-http://ub2vjlzp.virelloso.top/iptv/AMGSMZ4AXBSEPM/31869/index.m3u8
-#EXTINF:0 tvg-rec="0",M+ Cine Español HD ES
-#EXTGRP:кино
-http://ub2vjlzp.virelloso.top/iptv/AMGSMZ4AXBSEPM/31870/index.m3u8
-#EXTINF:0 tvg-rec="0",M+ Estrenos HD ES
-#EXTGRP:кино
-http://ub2vjlzp.virelloso.top/iptv/AMGSMZ4AXBSEPM/31872/index.m3u8
-#EXTINF:0 tvg-rec="0",Warner TV HD ES
-#EXTGRP:кино
-http://ub2vjlzp.virelloso.top/iptv/AMGSMZ4AXBSEPM/31873/index.m3u8
-#EXTINF:0 tvg-rec="0",AXN HD ES
-#EXTGRP:кино
-http://ub2vjlzp.virelloso.top/iptv/AMGSMZ4AXBSEPM/31877/index.m3u8
-#EXTINF:0 tvg-rec="0",SYFY HD ES
-#EXTGRP:кино
-http://ub2vjlzp.virelloso.top/iptv/AMGSMZ4AXBSEPM/31880/index.m3u8
-#EXTINF:0 tvg-rec="0",Atreseries HD ES
-#EXTGRP:кино
-http://ub2vjlzp.virelloso.top/iptv/AMGSMZ4AXBSEPM/31882/index.m3u8
-#EXTINF:0 tvg-rec="0",TCM HD ES
-#EXTGRP:кино
-http://ub2vjlzp.virelloso.top/iptv/AMGSMZ4AXBSEPM/31883/index.m3u8
 #EXTINF:0 tvg-rec="0",КиноСезон HD
 #EXTGRP:кино
 http://ub2vjlzp.virelloso.top/iptv/AMGSMZ4AXBSEPM/31889/index.m3u8
-#EXTINF:0 tvg-rec="0",Suspenso HD ES
-#EXTGRP:кино
-http://ub2vjlzp.virelloso.top/iptv/AMGSMZ4AXBSEPM/31906/index.m3u8
 #EXTINF:0 tvg-rec="0",КиноКульт HD
 #EXTGRP:кино
 http://ub2vjlzp.virelloso.top/iptv/AMGSMZ4AXBSEPM/31914/index.m3u8
@@ -2335,65 +2251,6 @@ http://ub2vjlzp.virelloso.top/iptv/AMGSMZ4AXBSEPM/32110/index.m3u8
 #EXTINF:0 tvg-rec="0",FilmBox+ Festival
 #EXTGRP:кино
 http://ub2vjlzp.virelloso.top/iptv/AMGSMZ4AXBSEPM/32111/index.m3u8
-#EXTINF:0 tvg-rec="0",Ale Kino!+ PL
-#EXTGRP:кино
-http://ub2vjlzp.virelloso.top/iptv/AMGSMZ4AXBSEPM/32186/index.m3u8
-#EXTINF:0 tvg-rec="0",U&Eden UK
-#EXTGRP:кино
-http://ub2vjlzp.virelloso.top/iptv/AMGSMZ4AXBSEPM/32256/index.m3u8
-#EXTINF:0 tvg-rec="0",U&Gold UK
-#EXTGRP:кино
-http://ub2vjlzp.virelloso.top/iptv/AMGSMZ4AXBSEPM/32257/index.m3u8
-#EXTINF:0 tvg-rec="0",U&Dave UK
-#EXTGRP:кино
-http://ub2vjlzp.virelloso.top/iptv/AMGSMZ4AXBSEPM/32258/index.m3u8
-#EXTINF:0 tvg-rec="0",Crime + Investigation UK
-#EXTGRP:кино
-http://ub2vjlzp.virelloso.top/iptv/AMGSMZ4AXBSEPM/32259/index.m3u8
-#EXTINF:0 tvg-rec="0",U&Alibi UK
-#EXTGRP:кино
-http://ub2vjlzp.virelloso.top/iptv/AMGSMZ4AXBSEPM/32260/index.m3u8
-#EXTINF:0 tvg-rec="0",Serie Club FR
-#EXTGRP:кино
-http://ub2vjlzp.virelloso.top/iptv/AMGSMZ4AXBSEPM/32264/index.m3u8
-#EXTINF:0 tvg-rec="0",Comedy Central DE
-#EXTGRP:кино
-http://ub2vjlzp.virelloso.top/iptv/AMGSMZ4AXBSEPM/32279/index.m3u8
-#EXTINF:0 tvg-rec="0",BTV Action BG
-#EXTGRP:кино
-http://ub2vjlzp.virelloso.top/iptv/AMGSMZ4AXBSEPM/32304/index.m3u8
-#EXTINF:0 tvg-rec="0",BTV Cinema BG
-#EXTGRP:кино
-http://ub2vjlzp.virelloso.top/iptv/AMGSMZ4AXBSEPM/32305/index.m3u8
-#EXTINF:0 tvg-rec="0",BTV Comedy BG
-#EXTGRP:кино
-http://ub2vjlzp.virelloso.top/iptv/AMGSMZ4AXBSEPM/32306/index.m3u8
-#EXTINF:0 tvg-rec="0",Diema BG
-#EXTGRP:кино
-http://ub2vjlzp.virelloso.top/iptv/AMGSMZ4AXBSEPM/32308/index.m3u8
-#EXTINF:0 tvg-rec="0",True Crime Xtra UK
-#EXTGRP:кино
-http://ub2vjlzp.virelloso.top/iptv/AMGSMZ4AXBSEPM/32326/index.m3u8
-#EXTINF:0 tvg-rec="0",Channel 4 HD UK
-#EXTGRP:кино
-http://ub2vjlzp.virelloso.top/iptv/AMGSMZ4AXBSEPM/32330/index.m3u8
-#EXTINF:0 tvg-rec="0",Legend Xtra UK
-#EXTGRP:кино
-http://ub2vjlzp.virelloso.top/iptv/AMGSMZ4AXBSEPM/32335/index.m3u8
-#EXTINF:0 tvg-rec="0",Legend UK
-#EXTGRP:кино
-http://ub2vjlzp.virelloso.top/iptv/AMGSMZ4AXBSEPM/32336/index.m3u8
-#EXTINF:0 tvg-rec="0",HBO Max Avances HD ES
-#EXTGRP:кино
-http://ub2vjlzp.virelloso.top/iptv/AMGSMZ4AXBSEPM/32346/index.m3u8
-#EXTINF:0 tvg-rec="0",SkyShowtime 1 HD ES
-#EXTGRP:кино
-http://ub2vjlzp.virelloso.top/iptv/AMGSMZ4AXBSEPM/32347/index.m3u8
-#EXTINF:0 tvg-rec="0",AXN Movies HD ES
-#EXTGRP:кино
-http://ub2vjlzp.virelloso.top/iptv/AMGSMZ4AXBSEPM/32348/index.m3u8
-
-
 
 #EXTINF:0 tvg-rec="0",Viasat Kino World HD orig
 #EXTGRP:HD Orig
