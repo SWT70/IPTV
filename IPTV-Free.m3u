@@ -1631,7 +1631,30 @@ https://d198ro05q94rc4.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 
 
 
-
+#EXTINF:-1 group-title="🌏 Познавательные" ,Смотрим 100% Любовь
+https://stream.smotrim.ru/hls3/fasttv01/playlist_3.m3u8
+#EXTINF:-1 group-title="🌏 Познавательные" ,Смотрим 100% Мужское
+https://stream.smotrim.ru/hls3/fasttv02/playlist_3.m3u8
+#EXTINF:-1 group-title="🌏 Познавательные" ,Смотрим 100% Классика
+https://stream.smotrim.ru/hls3/fasttv03/playlist_3.m3u8
+#EXTINF:-1 group-title="🌏 Познавательные" ,Смотрим 100% Праздник
+https://stream.smotrim.ru/hls3/fasttv04/playlist_3.m3u8
+#EXTINF:-1 group-title="🌏 Познавательные" ,Смотрим 100% Детское
+https://stream.smotrim.ru/hls3/fasttv05/playlist_3.m3u8
+#EXTINF:-1 group-title="🌏 Познавательные" ,Смотрим 100% Факты
+https://stream.smotrim.ru/hls3/fasttv06/playlist_3.m3u8
+#EXTINF:-1 group-title="🌏 Познавательные" ,Смотрим 100% Горького
+https://stream.smotrim.ru/hls/fasttv07/playlist_3.m3u8
+#EXTINF:-1 group-title="🌏 Познавательные" ,Смотрим 100% К одному
+https://stream.smotrim.ru/hls3/fasttv08/playlist_3.m3u8
+#EXTINF:-1 group-title="🌏 Познавательные" ,Смотрим 100% Ток-шоу
+https://stream.smotrim.ru/hls3/fasttv09/playlist_3.m3u8
+#EXTINF:-1 group-title="🌏 Познавательные" ,Соловьев Live
+https://stream.smotrim.ru/hls/solovievlive/playlist_5.m3u8
+#EXTINF:-1 group-title="🌏 Познавательные" ,Лен ТВ 24
+https://stream.smotrim.ru/hls/lentv24/playlist_5.m3u8
+#EXTINF:-1 group-title="🌏 Познавательные" ,Честный детектив
+https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/tracks-v5a1/mono.m3u8
 #EXTINF:-1 tvg-id="zal-suda" tvg-logo="https://iptvx.one/picons/zal-suda.png" group-title="🌏 Познавательные", Зал суда
 http://77.235.1.19:8000/play/a07m/index.m3u8
 #EXTINF:-1 group-title="🌏 Познавательные" tvg-id="" tvg-logo="http://epg.one/img2/1681.png",Охотник и Рыболов
